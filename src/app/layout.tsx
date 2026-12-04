@@ -39,6 +39,10 @@ export const metadata: Metadata = {
   },
   category: "news",
   formatDetection: { telephone: false, address: false, email: false },
+  /** 애드센스 사이트 소유 확인 메타태그 */
+  other: {
+    "google-adsense-account": site.adsensePublisherId,
+  },
 };
 
 export const viewport: Viewport = {

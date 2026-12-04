@@ -13,18 +13,19 @@ export const site = {
   tagline: "매일의 흐름을 읽는 인사이트 매거진",
   description:
     "테크·AI, 경제·생활, 트렌드·문화, 심층 가이드까지. 오늘 알아야 할 흐름을 근거와 사례, 바로 써먹을 수 있는 체크리스트로 정리해 전하는 디지털 매거진입니다.",
-  /** 운영 도메인 (Vercel 배포 후 실제 도메인으로 교체) */
-  url: "https://dailypulse.kr",
+  /** 운영 도메인 */
+  url: "https://dailypulse.co.kr",
   locale: "ko_KR",
   lang: "ko",
-  contactEmail: "contact@dailypulse.kr",
+  contactEmail: "contact@dailypulse.co.kr",
   editor: {
     name: "데일리펄스 편집부",
     role: "편집·리서치",
     bio: "여러 산업의 공개 자료와 현장의 목소리를 교차 확인해, 읽고 바로 적용할 수 있는 글을 만듭니다.",
   },
-  /** 애드센스 승인 후 실제 게시자 ID로 교체하세요. ex) ca-pub-1234567890123456 */
-  adsensePublisherId: "ca-pub-XXXXXXXXXXXXXXXX",
+  /** 애드센스 게시자 ID (public/ads.txt 의 pub-… 값과 동일) */
+  adsensePublisherId: "ca-pub-3760468716769489",
+  /** 광고 단위 슬롯 ID — 애드센스에서 광고 단위를 만든 뒤 교체 (0000000000 이면 본문 광고 미노출) */
   adsenseSlotHeader: "0000000000",
   adsenseSlotArticle: "0000000000",
   social: {

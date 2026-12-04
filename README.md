@@ -90,19 +90,19 @@ featured: false            # true 이면 홈 히어로에 노출
 
 | 항목 | 현재 값 | 교체할 값 |
 | --- | --- | --- |
-| `url` | `https://dailypulse.kr` | 실제 도메인 |
-| `contactEmail` | `contact@dailypulse.kr` | 실제 수신 메일 |
-| `adsensePublisherId` | `ca-pub-XXXXXXXXXXXXXXXX` | 애드센스 게시자 ID |
+| `url` | `https://dailypulse.co.kr` | 실제 도메인 |
+| `contactEmail` | `contact@dailypulse.co.kr` | 실제 수신 메일 |
+| `adsensePublisherId` | `ca-pub-3760468716769489` | 애드센스 게시자 ID |
 | `adsenseSlotArticle` | `0000000000` | 광고 단위 슬롯 ID |
 
 그리고 `public/ads.txt`의 게시자 ID도 같은 값으로 바꿉니다.
 
 ```
-google.com, pub-실제ID, DIRECT, f08c47fec0942fa0
+google.com, pub-3760468716769489, DIRECT, f08c47fec0942fa0
 ```
 
-- 게시자 ID가 `XXXX`를 포함하면 애드센스 스크립트와 광고 지면은 **렌더링되지 않습니다** (승인 전 콘솔 오류·빈 광고 박스 방지).
-- 실제 ID를 넣으면 `layout.tsx`에서 스크립트가 자동 로드되고, 기사 하단에 광고 지면이 표시됩니다.
+- 광고 단위 슬롯 ID가 `0000000000`인 동안에는 본문 광고 지면을 그리지 않습니다 (빈 광고 박스·콘솔 오류 방지).
+- 게시자 ID가 실제 값이면 `layout.tsx`에서 애드센스 스크립트가 자동 로드되고 `google-adsense-account` 확인 메타태그가 출력됩니다. 슬롯 ID까지 넣으면 기사 하단에 광고 지면이 표시됩니다.
 
 ## 5. Vercel 배포
 
