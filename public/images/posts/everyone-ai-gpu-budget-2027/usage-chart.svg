@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f2a4a"/>
+  <text x="70" y="90" font-family="sans-serif" font-size="42" font-weight="bold" fill="#ffffff">모두의 AI 출시 3일 성적</text>
+  <text x="70" y="135" font-family="sans-serif" font-size="24" fill="#bcd3ee">2026년 12월 15일부터 17일까지, 하루 평균 기준</text>
+  <text x="70" y="220" font-family="sans-serif" font-size="26" fill="#ffffff">전체 이용자 203만 3천 명</text>
+  <rect x="70" y="240" width="900" height="46" rx="8" fill="#4da3ff"/>
+  <text x="70" y="350" font-family="sans-serif" font-size="26" fill="#ffffff">활성 이용자 63만 1천 명 (전체의 약 31%)</text>
+  <rect x="70" y="370" width="279" height="46" rx="8" fill="#ffb84d"/>
+  <text x="70" y="480" font-family="sans-serif" font-size="26" fill="#ffffff">누적 앱 다운로드 120만 1천 건</text>
+  <rect x="70" y="500" width="532" height="46" rx="8" fill="#5fd08a"/>
+  <text x="70" y="625" font-family="sans-serif" font-size="22" fill="#bcd3ee">자료: 과학기술정보통신부 2026년 12월 18일 발표 · 데일리펄스 제작</text>
+</svg>
