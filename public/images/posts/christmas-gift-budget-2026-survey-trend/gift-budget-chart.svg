@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="크리스마스 선물 구입 총예산 구간별 비율">
+  <rect width="1200" height="675" fill="#fff7ed"/>
+  <text x="70" y="90" font-family="sans-serif" font-size="44" font-weight="700" fill="#7c2d12">크리스마스 선물 총예산 구간</text>
+  <text x="70" y="140" font-family="sans-serif" font-size="26" fill="#9a3412">평균 16만 2,473원 · 10만 원 이하 56.9%</text>
+  <g font-family="sans-serif" font-size="28" fill="#431407">
+    <text x="70" y="240">5만 원 이하</text>
+    <rect x="430" y="205" width="594" height="48" rx="10" fill="#c2410c"/>
+    <text x="1040" y="240" font-weight="700">29.7%</text>
+    <text x="70" y="340">5만 원 초과∼10만 원</text>
+    <rect x="430" y="305" width="544" height="48" rx="10" fill="#ea580c"/>
+    <text x="990" y="340" font-weight="700">27.2%</text>
+    <text x="70" y="440">10만 원 초과∼20만 원</text>
+    <rect x="430" y="405" width="464" height="48" rx="10" fill="#f97316"/>
+    <text x="910" y="440" font-weight="700">23.2%</text>
+    <text x="70" y="540">20만 원 초과</text>
+    <rect x="430" y="505" width="398" height="48" rx="10" fill="#fdba74"/>
+    <text x="844" y="540" font-weight="700">19.9%</text>
+  </g>
+  <text x="70" y="625" font-family="sans-serif" font-size="22" fill="#9a3412">코리아데이터월드 2026년 12월 12일부터 이틀간 성인 700명 조사 · 데일리펄스 제작</text>
+</svg>
