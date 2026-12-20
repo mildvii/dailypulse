@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="친환경 냉매 교체 지원사업 지원율과 한도">
+  <rect width="1200" height="675" fill="#ecfdf5"/>
+  <text x="70" y="90" font-family="sans-serif" font-size="44" font-weight="700" fill="#064e3b">친환경 냉매 교체 지원</text>
+  <text x="70" y="140" font-family="sans-serif" font-size="26" fill="#047857">2027년 예산 200억 원 · 12월 21일부터 신청</text>
+  <g font-family="sans-serif" font-size="28" fill="#022c22">
+    <text x="70" y="240">중소기업 지원율</text>
+    <rect x="430" y="205" width="560" height="48" rx="10" fill="#059669"/>
+    <text x="1010" y="240" font-weight="700">70%</text>
+    <text x="70" y="340">중견기업 지원율</text>
+    <rect x="430" y="305" width="400" height="48" rx="10" fill="#34d399"/>
+    <text x="850" y="340" font-weight="700">50%</text>
+    <text x="70" y="440">기기 1대당 한도</text>
+    <rect x="430" y="405" width="400" height="48" rx="10" fill="#6ee7b7"/>
+    <text x="850" y="440" font-weight="700">최대 10억 원</text>
+    <text x="70" y="540">업체당 한도</text>
+    <rect x="430" y="505" width="560" height="48" rx="10" fill="#a7f3d0"/>
+    <text x="1010" y="540" font-weight="700">최대 30억 원</text>
+  </g>
+  <text x="70" y="625" font-family="sans-serif" font-size="22" fill="#047857">기후에너지환경부·한국환경공단 2026년 12월 20일 발표 기준 · 데일리펄스 제작</text>
+</svg>
