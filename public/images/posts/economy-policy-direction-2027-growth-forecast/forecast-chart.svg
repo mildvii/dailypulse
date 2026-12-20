@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#f7f9fc"/>
+<text x="70" y="82" font-family="sans-serif" font-size="42" font-weight="700" fill="#13233a">2027년 한국 성장률 전망, 기관별 차이</text>
+<text x="70" y="128" font-family="sans-serif" font-size="24" fill="#5b6b80">정부 기존 전망 2.2%와 한국은행 4.1%의 간극은 1.9%포인트입니다</text>
+<g font-family="sans-serif" font-size="27" fill="#13233a">
+<text x="70" y="225">정부 (2026년 7월)</text><rect x="430" y="192" width="264" height="44" rx="8" fill="#94a3b8"/><text x="714" y="225" font-weight="700">2.2%</text>
+<text x="70" y="325">IMF</text><rect x="430" y="292" width="396" height="44" rx="8" fill="#38bdf8"/><text x="846" y="325" font-weight="700">3.3%</text>
+<text x="70" y="425">KDI (2026년 11월)</text><rect x="430" y="392" width="468" height="44" rx="8" fill="#2563eb"/><text x="918" y="425" font-weight="700">3.9%</text>
+<text x="70" y="525">한국은행 (2026년 11월)</text><rect x="430" y="492" width="492" height="44" rx="8" fill="#0f766e"/><text x="942" y="525" font-weight="700">4.1%</text>
+</g>
+<text x="70" y="620" font-family="sans-serif" font-size="22" fill="#64748b">기준: 각 기관 발표 시점 전망치 · 데일리펄스 제작</text>
+</svg>
