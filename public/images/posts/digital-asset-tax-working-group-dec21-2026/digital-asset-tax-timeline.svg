@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f2a43"/>
+  <text x="70" y="95" font-family="sans-serif" font-size="44" font-weight="bold" fill="#ffffff">가상자산 과세, 2029년 시행</text>
+  <text x="70" y="145" font-family="sans-serif" font-size="26" fill="#bcd3e8">디지털자산 과세 민관합동 워킹그룹 2026년 12월 21일 출범</text>
+  <line x1="90" y1="300" x2="1110" y2="300" stroke="#3f7fbf" stroke-width="6"/>
+  <circle cx="180" cy="300" r="16" fill="#ffd166"/>
+  <circle cx="480" cy="300" r="16" fill="#ffd166"/>
+  <circle cx="780" cy="300" r="16" fill="#ffd166"/>
+  <circle cx="1050" cy="300" r="16" fill="#ff7b72"/>
+  <text x="180" y="255" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="bold" fill="#ffffff">2026.12.21</text>
+  <text x="180" y="355" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#dbe9f5">워킹그룹 출범</text>
+  <text x="480" y="255" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="bold" fill="#ffffff">2027년 상반기</text>
+  <text x="480" y="355" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#dbe9f5">제도개선 방안 마련</text>
+  <text x="780" y="255" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="bold" fill="#ffffff">2028년 상반기</text>
+  <text x="780" y="355" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#dbe9f5">세부 과세기준 발표</text>
+  <text x="1050" y="255" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="bold" fill="#ffffff">2029.01.01</text>
+  <text x="1050" y="355" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#dbe9f5">과세 시행</text>
+  <rect x="70" y="450" width="330" height="150" rx="18" fill="#173c5e"/>
+  <rect x="435" y="450" width="330" height="150" rx="18" fill="#173c5e"/>
+  <rect x="800" y="450" width="330" height="150" rx="18" fill="#173c5e"/>
+  <text x="235" y="520" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#ffd166">연 250만 원</text>
+  <text x="235" y="565" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#dbe9f5">기본공제 유지</text>
+  <text x="600" y="520" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#ffd166">22%</text>
+  <text x="600" y="565" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#dbe9f5">지방소득세 포함 세율</text>
+  <text x="965" y="520" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#ffd166">손실 3년</text>
+  <text x="965" y="565" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#dbe9f5">이월공제 신설</text>
+</svg>
