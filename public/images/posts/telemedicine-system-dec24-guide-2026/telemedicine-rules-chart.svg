@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#0f2a3d"/>
+<text x="70" y="90" font-family="sans-serif" font-size="44" font-weight="700" fill="#ffffff">비대면진료, 12월 24일부터 정식 시행</text>
+<text x="70" y="140" font-family="sans-serif" font-size="24" fill="#bcd6e8">보건복지부 실시기준 발표 · 2026년 12월 20일</text>
+<rect x="70" y="190" width="500" height="300" rx="16" fill="#123f5c"/>
+<text x="105" y="250" font-family="sans-serif" font-size="32" font-weight="700" fill="#7dd3fc">재진</text>
+<text x="105" y="310" font-family="sans-serif" font-size="26" fill="#ffffff">최근 6개월 내 같은 의료기관</text>
+<text x="105" y="355" font-family="sans-serif" font-size="26" fill="#ffffff">같은 증상 대면진료 이력</text>
+<text x="105" y="430" font-family="sans-serif" font-size="30" font-weight="700" fill="#ffffff">지역·처방일수 제한 없음</text>
+<rect x="630" y="190" width="500" height="300" rx="16" fill="#5c2e12"/>
+<text x="665" y="250" font-family="sans-serif" font-size="32" font-weight="700" fill="#fdba74">초진</text>
+<text x="665" y="310" font-family="sans-serif" font-size="26" fill="#ffffff">거주지와 같은 시·도 의료기관</text>
+<text x="665" y="355" font-family="sans-serif" font-size="26" fill="#ffffff">처방 7일 이내 원칙</text>
+<text x="665" y="430" font-family="sans-serif" font-size="30" font-weight="700" fill="#ffffff">예외 시 연 1회 30일 이내</text>
+<text x="70" y="565" font-family="sans-serif" font-size="24" fill="#bcd6e8">시행 초기 6개월 계도기간 · 약은 약국 수령이 원칙</text>
+<text x="70" y="625" font-family="sans-serif" font-size="20" fill="#8fb0c7">데일리펄스 제작</text>
+</svg>
