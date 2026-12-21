@@ -4,7 +4,7 @@ import { ToolShell, ResultRow, fmt, inputCls, labelCls } from "@/components/Tool
 
 // 소득세법 제59조의3: 연금저축 600만원, 퇴직연금 합산 900만원 한도
 // 공제율: 총급여 5,500만원(종합소득금액 4,500만원) 이하 15%, 초과 12% (+지방소득세 10%)
-export function calcPension(salary: number, savings: number, irp: number) {
+function calcPension(salary: number, savings: number, irp: number) {
   const rate = salary <= 55000000 ? 0.15 : 0.12;
   const eligible = Math.min(Math.min(savings, 6000000) + irp, 9000000);
   const remaining = 9000000 - eligible;

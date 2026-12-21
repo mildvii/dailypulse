@@ -4,7 +4,7 @@ import { ToolShell, ResultRow, fmt, inputCls, labelCls } from "@/components/Tool
 
 // 지방세법 제127조(세율)·제128조(연납 공제)·시행령 제125조(이자율 연 5%)·제151조(지방교육세 30%)
 // 차령 경감: 차령 3년부터 연 5%씩, 최대 50%(12년 이상)
-export function calcCarTax(cc: number, ageYears: number, month: number, ev: boolean) {
+function calcCarTax(cc: number, ageYears: number, month: number, ev: boolean) {
   const rate = cc <= 1000 ? 80 : cc <= 1600 ? 140 : 200;
   const base = ev ? 100000 : cc * rate;
   const reliefRate = ev ? 0 : Math.min(Math.max(ageYears - 2, 0), 10) * 0.05;

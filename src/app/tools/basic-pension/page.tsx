@@ -6,7 +6,7 @@ import { ToolShell, ResultRow, fmt, inputCls, labelCls } from "@/components/Tool
 // 소득평가액 = 0.7×(근로소득-116만원)+기타소득 (부부는 각자 근로소득 공제)
 // 재산환산 = {(일반재산-기본재산공제)+(금융재산-2,000만원)-부채}×연4%÷12
 const BASIC: Record<string, number> = { city: 135000000, mid: 85000000, rural: 72500000 };
-export function calcBasicPension(couple: boolean, labor1: number, labor2: number, other: number,
+function calcBasicPension(couple: boolean, labor1: number, labor2: number, other: number,
   general: number, financial: number, debt: number, region: string) {
   const laborEval = (x: number) => 0.7 * Math.max(x - 1160000, 0);
   const incomeEval = laborEval(labor1) + (couple ? laborEval(labor2) : 0) + other;
