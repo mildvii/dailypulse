@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="2027학년도 국가장학금 1차 신청 마감과 구간별 연간 지원 금액">
+  <rect width="1200" height="675" fill="#123524"/>
+  <rect x="56" y="52" width="1088" height="571" rx="28" fill="#ffffff"/>
+  <text x="96" y="128" font-family="sans-serif" font-size="30" font-weight="700" fill="#15803d">2027학년도 1학기 국가장학금</text>
+  <text x="96" y="196" font-family="sans-serif" font-size="54" font-weight="800" fill="#102a43">1차 신청, 1월 7일 18시 마감</text>
+  <text x="96" y="250" font-family="sans-serif" font-size="28" fill="#52606d">합격 전 신입생도 신청 가능 · 가구원 동의는 1월 14일 18시까지</text>
+  <g font-family="sans-serif">
+    <rect x="96" y="300" width="240" height="190" rx="20" fill="#e8f7ee"/>
+    <text x="126" y="368" font-size="50" font-weight="800" fill="#15803d">600만 원</text>
+    <text x="126" y="420" font-size="25" fill="#243b53">가 구간 연간 최대</text>
+    <text x="126" y="454" font-size="22" fill="#627d98">기존 1구간부터 3구간까지</text>
+    <rect x="360" y="300" width="240" height="190" rx="20" fill="#eaf2ff"/>
+    <text x="390" y="368" font-size="50" font-weight="800" fill="#1d4ed8">440만 원</text>
+    <text x="390" y="420" font-size="25" fill="#243b53">나 구간 연간 최대</text>
+    <text x="390" y="454" font-size="22" fill="#627d98">기존 4구간부터 6구간까지</text>
+    <rect x="624" y="300" width="240" height="190" rx="20" fill="#fff4e5"/>
+    <text x="654" y="368" font-size="50" font-weight="800" fill="#c2410c">360만 원</text>
+    <text x="654" y="420" font-size="25" fill="#243b53">다 구간 연간 최대</text>
+    <text x="654" y="454" font-size="22" fill="#627d98">기존 7구간과 8구간</text>
+    <rect x="888" y="300" width="216" height="190" rx="20" fill="#f3e8ff"/>
+    <text x="918" y="368" font-size="50" font-weight="800" fill="#7e22ce">100만 원</text>
+    <text x="918" y="420" font-size="25" fill="#243b53">라 구간 연간 최대</text>
+    <text x="918" y="454" font-size="22" fill="#627d98">기존 9구간</text>
+  </g>
+  <text x="96" y="560" font-family="sans-serif" font-size="24" fill="#52606d">기초와 차상위는 등록금 전액 · 금액은 2027년 연간 지원 예정 단가 기준</text>
+</svg>
