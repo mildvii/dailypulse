@@ -12,6 +12,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${site.url}/contact`, lastModified: latest, changeFrequency: "monthly", priority: 0.5 },
     { url: `${site.url}/tags`, lastModified: latest, changeFrequency: "weekly", priority: 0.5 },
     { url: `${site.url}/search`, lastModified: latest, changeFrequency: "weekly", priority: 0.4 },
+    { url: `${site.url}/tools`, lastModified: latest, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${site.url}/tools/car-tax`, lastModified: latest, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${site.url}/tools/pension-limit`, lastModified: latest, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${site.url}/tools/basic-pension`, lastModified: latest, changeFrequency: "monthly", priority: 0.8 },
     { url: `${site.url}/privacy`, lastModified: latest, changeFrequency: "yearly", priority: 0.3 },
     { url: `${site.url}/terms`, lastModified: latest, changeFrequency: "yearly", priority: 0.3 },
   ];

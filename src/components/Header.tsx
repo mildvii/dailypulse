@@ -129,6 +129,20 @@ export function Header() {
                 홈
               </Link>
             </li>
+            <li>
+              <Link
+                href="/tools"
+                className={`relative flex h-11 items-center gap-1.5 text-[13.5px] font-medium transition-colors ${
+                  isActive("/tools") ? "text-accent" : "text-ink-soft hover:text-ink"
+                }`}
+              >
+                도구
+                <span className="text-[10px] font-normal tracking-wide text-ink-mute">TOOLS</span>
+                {isActive("/tools") && (
+                  <span className="absolute inset-x-0 bottom-0 h-[2px] bg-accent" />
+                )}
+              </Link>
+            </li>
             {categories.map((c) => (
               <li key={c.slug}>
                 <Link
@@ -195,6 +209,11 @@ export function Header() {
             ))}
           </ul>
           <ul className="mt-6 space-y-3 text-[14px] text-ink-soft">
+            <li>
+              <Link href="/tools" onClick={() => setOpen(false)}>
+                생활 계산 도구
+              </Link>
+            </li>
             <li>
               <Link href="/about" onClick={() => setOpen(false)}>
                 사이트 소개 · 편집 원칙
