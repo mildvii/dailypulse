@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="피지컬 AI 얼라이언스 490개 기업 기관 참여와 2027년 추진 방향">
+  <rect width="1200" height="675" fill="#0f2a43"/>
+  <rect x="56" y="52" width="1088" height="571" rx="28" fill="#ffffff"/>
+  <text x="96" y="128" font-family="sans-serif" font-size="30" font-weight="700" fill="#2563eb">2026년 12월 21일 발표</text>
+  <text x="96" y="196" font-family="sans-serif" font-size="54" font-weight="800" fill="#102a43">피지컬 AI, 공장으로 갑니다</text>
+  <text x="96" y="250" font-family="sans-serif" font-size="28" fill="#52606d">얼라이언스 참여 기업과 기관이 출범 초기보다 크게 늘었습니다</text>
+  <g font-family="sans-serif">
+    <rect x="96" y="300" width="300" height="190" rx="20" fill="#eaf2ff"/>
+    <text x="126" y="368" font-size="58" font-weight="800" fill="#1d4ed8">490곳</text>
+    <text x="126" y="420" font-size="25" fill="#243b53">참여 기업과 기관</text>
+    <text x="126" y="454" font-size="22" fill="#627d98">출범 초기 120여 곳에서 확대</text>
+    <rect x="450" y="300" width="300" height="190" rx="20" fill="#e8f7ee"/>
+    <text x="480" y="368" font-size="58" font-weight="800" fill="#15803d">22곳</text>
+    <text x="480" y="420" font-size="25" fill="#243b53">중소 제조기업 컨설팅</text>
+    <text x="480" y="454" font-size="22" fill="#627d98">모두의 AI 공장장 사업</text>
+    <rect x="804" y="300" width="300" height="190" rx="20" fill="#fff4e5"/>
+    <text x="834" y="368" font-size="58" font-weight="800" fill="#c2410c">30여 개</text>
+    <text x="834" y="420" font-size="25" fill="#243b53">사업화 후보 과제</text>
+    <text x="834" y="454" font-size="22" fill="#627d98">정책금융 연계 대상 발굴</text>
+  </g>
+  <text x="96" y="566" font-family="sans-serif" font-size="24" fill="#52606d">2027년 방향: 데이터 기준 마련, 스마트공장 연계, 실증과 투자 연결</text>
+</svg>
