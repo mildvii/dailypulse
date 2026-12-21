@@ -16,7 +16,6 @@ export default function HomePage() {
   const latest = rest.slice(0, 4);
   const picks = rest.slice(0, 3);
   const tags = getAllTags().slice(0, 12);
-  const avgChars = Math.round(posts.reduce((sum, p) => sum + p.charCount, 0) / Math.max(posts.length, 1));
 
   return (
     <>
@@ -199,7 +198,7 @@ export default function HomePage() {
               {[
                 { k: String(categories.length), v: "섹션" },
                 { k: String(posts.length), v: "심층 기사" },
-                { k: `${Math.round(avgChars / 100) * 100}자`, v: "평균 분량" },
+                { k: "매일 5편", v: "새 글 발행" },
                 { k: "0", v: "클릭베이트" },
               ].map((item) => (
                 <div key={item.v} className="bg-ink px-5 py-6 text-center">

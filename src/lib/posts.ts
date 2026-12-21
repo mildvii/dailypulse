@@ -214,7 +214,8 @@ export function getPostsByCategory(category: CategorySlug): PostMeta[] {
 
 export function getFeatured(): PostMeta | null {
   const posts = getAllPosts();
-  return posts.find((p) => p.featured) ?? posts[0] ?? null;
+  // 히어로는 항상 최신 글(posts는 날짜 내림차순 정렬)
+  return posts[0] ?? null;
 }
 
 export function getLatest(limit?: number): PostMeta[] {

@@ -86,7 +86,7 @@ export default function AboutPage() {
                 표와 체크리스트로 바꿔, 읽고 나서 바로 움직일 수 있게 만듭니다.
               </p>
               <p>
-                현재까지 {categories.length}개 섹션에 {posts.length}편의 심층 기사를 발행했고, 매주 새 글을 더하고 있습니다.
+                현재까지 {categories.length}개 섹션에 {posts.length}편의 심층 기사를 발행했고, 매일 새 글을 더하고 있습니다.
                 모든 글은 발행일과 분량, 읽는 데 걸리는 시간을 함께 표시합니다.
               </p>
             </div>
