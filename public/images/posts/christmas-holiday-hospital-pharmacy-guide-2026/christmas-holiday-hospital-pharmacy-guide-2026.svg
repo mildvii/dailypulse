@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#123524"/>
+<text x="70" y="100" font-family="sans-serif" font-size="44" font-weight="bold" fill="#ffffff">성탄절 연휴 문 여는 병원·약국</text>
+<text x="70" y="155" font-family="sans-serif" font-size="30" fill="#cde8d8">12월 25일부터 27일까지 사흘 연휴, 조회 순서가 핵심입니다</text>
+<g font-family="sans-serif">
+<rect x="70" y="220" width="320" height="300" rx="24" fill="#ffffff"/>
+<text x="100" y="290" font-size="32" font-weight="bold" fill="#123524">병원 찾기</text>
+<text x="100" y="360" font-size="48" font-weight="bold" fill="#0a7a5c">이젠 포털</text>
+<text x="100" y="430" font-size="27" fill="#333333">지역·진료과 조회 후 전화 확인</text>
+<rect x="440" y="220" width="320" height="300" rx="24" fill="#ffffff"/>
+<text x="470" y="290" font-size="32" font-weight="bold" fill="#123524">달빛어린이병원</text>
+<text x="470" y="360" font-size="52" font-weight="bold" fill="#1464b8">157개소</text>
+<text x="470" y="430" font-size="27" fill="#333333">2026년 12월 기준 전국 운영</text>
+<rect x="810" y="220" width="320" height="300" rx="24" fill="#ffffff"/>
+<text x="840" y="290" font-size="32" font-weight="bold" fill="#123524">공휴일 가산</text>
+<text x="840" y="360" font-size="52" font-weight="bold" fill="#b85c14">30%</text>
+<text x="840" y="430" font-size="27" fill="#333333">기본진찰료에만 가산됩니다</text>
+</g>
+<text x="70" y="600" font-family="sans-serif" font-size="24" fill="#cde8d8">전화 안내 129·120, 응급 상황은 119 · 데일리펄스 제작</text>
+</svg>
