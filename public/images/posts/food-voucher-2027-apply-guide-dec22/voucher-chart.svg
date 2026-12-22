@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620">
+<rect width="1080" height="620" fill="#f7f9f4"/>
+<text x="60" y="70" font-family="sans-serif" font-size="36" font-weight="bold" fill="#1d3a24">2027년 농식품바우처 월 지원금</text>
+<text x="60" y="112" font-family="sans-serif" font-size="22" fill="#52635a">가구원 수별 · 농림축산식품부 2026년 12월 21일 발표 기준</text>
+<g font-family="sans-serif" font-size="24" fill="#1d3a24">
+<text x="60" y="190">1인 가구</text><rect x="230" y="160" width="200" height="42" rx="8" fill="#7fb069"/><text x="450" y="190">월 5만 원</text>
+<text x="60" y="270">2인 가구</text><rect x="230" y="240" width="324" height="42" rx="8" fill="#5a9367"/><text x="574" y="270">월 8만 1,000원</text>
+<text x="60" y="350">3인 가구</text><rect x="230" y="320" width="412" height="42" rx="8" fill="#3f7d53"/><text x="662" y="350">월 10만 3,000원</text>
+<text x="60" y="430">4인 가구</text><rect x="230" y="400" width="500" height="42" rx="8" fill="#2d6a4f"/><text x="750" y="430">월 12만 5,000원</text>
+<text x="60" y="510">10인 이상</text><rect x="230" y="480" width="650" height="42" rx="8" fill="#1b4332"/><text x="900" y="510">23만 3,000원</text>
+</g>
+<text x="60" y="580" font-family="sans-serif" font-size="20" fill="#52635a">평균 25퍼센트 인상 · 국산 수산물 구매 가능 · 이월 한도 20퍼센트</text>
+</svg>
