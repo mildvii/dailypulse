@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#0f2a44"/>
+<text x="70" y="100" font-family="sans-serif" font-size="44" font-weight="bold" fill="#ffffff">2027년 경제정책방향</text>
+<text x="70" y="155" font-family="sans-serif" font-size="30" fill="#bcd6f2">성장률 전망 3.9% · 3대 민생 프로젝트 50조 원</text>
+<g font-family="sans-serif">
+<rect x="70" y="220" width="320" height="300" rx="24" fill="#ffffff"/>
+<text x="100" y="290" font-size="34" font-weight="bold" fill="#0f2a44">일자리</text>
+<text x="100" y="360" font-size="52" font-weight="bold" fill="#1464b8">239만 명+</text>
+<text x="100" y="430" font-size="28" fill="#333333">재정 11조 5000억 원</text>
+<rect x="440" y="220" width="320" height="300" rx="24" fill="#ffffff"/>
+<text x="470" y="290" font-size="34" font-weight="bold" fill="#0f2a44">서민금융</text>
+<text x="470" y="360" font-size="52" font-weight="bold" fill="#0a7a5c">207만 명+</text>
+<text x="470" y="430" font-size="28" fill="#333333">재정 3조 7000억 원</text>
+<rect x="810" y="220" width="320" height="300" rx="24" fill="#ffffff"/>
+<text x="840" y="290" font-size="34" font-weight="bold" fill="#0f2a44">주거</text>
+<text x="840" y="360" font-size="52" font-weight="bold" fill="#b85c14">251만 가구+</text>
+<text x="840" y="430" font-size="28" fill="#333333">재정 35조 원</text>
+</g>
+<text x="70" y="600" font-family="sans-serif" font-size="24" fill="#bcd6f2">2026년 12월 22일 정부 발표 기준 · 데일리펄스 제작</text>
+</svg>
