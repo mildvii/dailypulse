@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#0f2a4a"/>
+<text x="70" y="95" font-family="sans-serif" font-size="44" font-weight="bold" fill="#ffffff">공공기관 AI 활용 서비스 첫 전수조사</text>
+<text x="70" y="145" font-family="sans-serif" font-size="26" fill="#bcd6f5">2026년 12월 24일 행정안전부 발표 기준</text>
+<g font-family="sans-serif">
+<rect x="70" y="200" width="320" height="190" rx="18" fill="#ffffff"/>
+<text x="100" y="270" font-size="58" font-weight="bold" fill="#0f2a4a">1,118건</text>
+<text x="100" y="325" font-size="25" fill="#445">가동 중인 AI 서비스</text>
+<rect x="440" y="200" width="320" height="190" rx="18" fill="#ffffff"/>
+<text x="470" y="270" font-size="58" font-weight="bold" fill="#0f2a4a">397곳</text>
+<text x="470" y="325" font-size="25" fill="#445">조사 대상 1,094곳 중 운영 기관</text>
+<rect x="810" y="200" width="320" height="190" rx="18" fill="#ffffff"/>
+<text x="840" y="270" font-size="58" font-weight="bold" fill="#0f2a4a">51.9%</text>
+<text x="840" y="325" font-size="25" fill="#445">올해 새로 개시한 비중 (580건)</text>
+</g>
+<text x="70" y="475" font-family="sans-serif" font-size="28" fill="#ffffff">기관 유형별: 공공기관 487건 · 시군구 263건 · 중앙부처 166건</text>
+<text x="70" y="530" font-family="sans-serif" font-size="28" fill="#bcd6f5">이용 대상: 내부 직원용 62.8% / 일반국민 대상 31.2%</text>
+<text x="70" y="615" font-family="sans-serif" font-size="22" fill="#8fb0d8">데일리펄스 제작 · 자료: 행정안전부</text>
+</svg>
