@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#fff7ed"/>
+<text x="70" y="85" font-family="sans-serif" font-size="42" font-weight="700" fill="#1f2937">와디즈가 본 2027년 소비, 다섯 갈래</text>
+<text x="70" y="130" font-family="sans-serif" font-size="24" fill="#6b7280">2026년 1월 1일부터 12월 18일까지 프로젝트 1만 4,273개 분석</text>
+<g font-family="sans-serif" font-size="27" fill="#111827">
+<rect x="70" y="180" width="1060" height="72" rx="16" fill="#ffffff"/><text x="100" y="226">딴짓 브랜딩</text><text x="760" y="226" font-weight="700" fill="#ea580c">캐릭터·굿즈 펀딩액 +65%</text>
+<rect x="70" y="270" width="1060" height="72" rx="16" fill="#ffffff"/><text x="100" y="316">완전판 컬렉터</text><text x="760" y="316" font-weight="700" fill="#ea580c">합본·전집 도서 2.8배</text>
+<rect x="70" y="360" width="1060" height="72" rx="16" fill="#ffffff"/><text x="100" y="406">포켓 AI</text><text x="760" y="406" font-weight="700" fill="#ea580c">AI 프로젝트 440개, 2.4배</text>
+<rect x="70" y="450" width="1060" height="72" rx="16" fill="#ffffff"/><text x="100" y="496">키링 라이프</text><text x="760" y="496" font-weight="700" fill="#ea580c">참여 약 12만 3,000건, 2.6배</text>
+<rect x="70" y="540" width="1060" height="72" rx="16" fill="#ffffff"/><text x="100" y="586">K-힙트로</text><text x="760" y="586" font-weight="700" fill="#ea580c">펀딩액 33억 8,000만 원, +66%</text>
+</g>
+<text x="70" y="650" font-family="sans-serif" font-size="20" fill="#6b7280">전년 동기 대비, 와디즈 발표 기준 · 데일리펄스 제작</text>
+</svg>
