@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#14264a"/>
+<text x="70" y="100" font-family="sans-serif" font-size="44" font-weight="bold" fill="#ffffff">모두의 AI 성장사다리 4개월 성과</text>
+<text x="70" y="155" font-family="sans-serif" font-size="30" fill="#c9d8f5">배우고, 만들고, 공개하기까지 국민이 직접 시작한 프로젝트</text>
+<g font-family="sans-serif">
+<rect x="70" y="220" width="320" height="300" rx="24" fill="#ffffff"/>
+<text x="100" y="290" font-size="32" font-weight="bold" fill="#14264a">누적 방문</text>
+<text x="100" y="365" font-size="46" font-weight="bold" fill="#1464b8">71만 5,000여 건</text>
+<text x="100" y="435" font-size="27" fill="#333333">온라인과 오프라인 합산</text>
+<rect x="440" y="220" width="320" height="300" rx="24" fill="#ffffff"/>
+<text x="470" y="290" font-size="32" font-weight="bold" fill="#14264a">개발 프로젝트</text>
+<text x="470" y="365" font-size="52" font-weight="bold" fill="#0a7a5c">2만 5,519개</text>
+<text x="470" y="435" font-size="27" fill="#333333">공개 서비스 4,325건</text>
+<rect x="810" y="220" width="320" height="300" rx="24" fill="#ffffff"/>
+<text x="840" y="290" font-size="32" font-weight="bold" fill="#14264a">2027년 라운지</text>
+<text x="840" y="365" font-size="52" font-weight="bold" fill="#b85c14">5곳에서 20곳</text>
+<text x="840" y="435" font-size="27" fill="#333333">스마트폰 바이브코딩 개편</text>
+</g>
+<text x="70" y="600" font-family="sans-serif" font-size="24" fill="#c9d8f5">2026년 12월 23일 과학기술정보통신부 성과보고회 기준 · 데일리펄스 제작</text>
+</svg>
