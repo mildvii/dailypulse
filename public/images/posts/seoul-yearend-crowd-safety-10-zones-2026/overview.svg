@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#0f2a43"/>
+<text x="70" y="105" font-family="sans-serif" font-size="46" font-weight="700" fill="#ffffff">서울 연말연시 인파 집중관리</text>
+<text x="70" y="165" font-family="sans-serif" font-size="30" fill="#bcd7f2">2026.12.24 부터 2027.01.03 까지 11일간</text>
+<g font-family="sans-serif">
+<rect x="70" y="220" width="320" height="250" rx="24" fill="#ffffff"/>
+<text x="105" y="300" font-size="30" fill="#44566b">중점관리지역</text>
+<text x="105" y="390" font-size="84" font-weight="800" fill="#0f2a43">10곳</text>
+<text x="105" y="440" font-size="24" fill="#44566b">지난해 8곳에서 확대</text>
+<rect x="440" y="220" width="320" height="250" rx="24" fill="#ffd166"/>
+<text x="475" y="300" font-size="30" fill="#5a4a1f">안전관리 인력</text>
+<text x="475" y="390" font-size="72" font-weight="800" fill="#0f2a43">1만563명</text>
+<text x="475" y="440" font-size="24" fill="#5a4a1f">경찰·소방 등 합동</text>
+<rect x="810" y="220" width="320" height="250" rx="24" fill="#ffffff"/>
+<text x="845" y="300" font-size="30" fill="#44566b">인파감지 CCTV</text>
+<text x="845" y="390" font-size="84" font-weight="800" fill="#0f2a43">1,092대</text>
+<text x="845" y="440" font-size="24" fill="#44566b">25개 자치구 96개 지역</text>
+</g>
+<text x="70" y="560" font-family="sans-serif" font-size="28" fill="#ffffff">명동·이태원·성수·홍대·강남역 등 인근 역은 출입구 통제와 무정차 통과 가능</text>
+<text x="70" y="615" font-family="sans-serif" font-size="22" fill="#bcd7f2">데일리펄스 제작 · 서울시 2026년 12월 23일 발표 기준</text>
+</svg>
