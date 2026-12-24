@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#0f2a43"/>
+<text x="70" y="105" font-family="sans-serif" font-size="52" font-weight="700" fill="#ffffff">고향사랑기부, 올해 마감 12월 31일</text>
+<text x="70" y="165" font-family="sans-serif" font-size="30" fill="#bcd6ee">세액공제 구간과 답례품 한도 · 2026년 12월 24일 행정안전부 안내 기준</text>
+<g font-family="sans-serif">
+<rect x="70" y="230" width="320" height="300" rx="24" fill="#ffffff"/>
+<text x="105" y="310" font-size="30" fill="#5a6b7c">10만 원 기부</text>
+<text x="105" y="385" font-size="58" font-weight="700" fill="#0f2a43">전액 공제</text>
+<text x="105" y="455" font-size="30" fill="#5a6b7c">답례품 최대 3만 원</text>
+<rect x="440" y="230" width="320" height="300" rx="24" fill="#ffe9a8"/>
+<text x="475" y="310" font-size="30" fill="#7a6420">10만 원 초과 20만 원 이하</text>
+<text x="475" y="385" font-size="58" font-weight="700" fill="#0f2a43">44% 공제</text>
+<text x="475" y="455" font-size="30" fill="#7a6420">20만 원 기부 시 14만 4천 원</text>
+<rect x="810" y="230" width="320" height="300" rx="24" fill="#ffffff"/>
+<text x="845" y="310" font-size="30" fill="#5a6b7c">20만 원 초과분</text>
+<text x="845" y="385" font-size="58" font-weight="700" fill="#0f2a43">16.5% 공제</text>
+<text x="845" y="455" font-size="30" fill="#5a6b7c">답례품 기부금의 30% 이내</text>
+</g>
+<text x="70" y="610" font-family="sans-serif" font-size="26" fill="#bcd6ee">주소지 광역·기초 지자체 기부 불가 · 개인만 참여 · 연 2,000만 원 한도</text>
+</svg>
