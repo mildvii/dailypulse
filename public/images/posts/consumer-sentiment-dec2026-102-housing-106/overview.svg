@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#f7f9fc"/>
+<text x="70" y="80" font-family="sans-serif" font-size="42" font-weight="700" fill="#14213d">12월 소비자심리, 석 달째 하락</text>
+<text x="70" y="125" font-family="sans-serif" font-size="24" fill="#526173">소비자심리지수 추이 · 한국은행 2026년 12월 24일 발표</text>
+<line x1="110" y1="540" x2="1080" y2="540" stroke="#cbd5e1" stroke-width="3"/>
+<line x1="110" y1="430" x2="1080" y2="430" stroke="#94a3b8" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="112" y="415" font-family="sans-serif" font-size="22" fill="#64748b">장기평균 기준 100</text>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="180" y="195" width="120" height="345" rx="14" fill="#7fb3d5"/><text x="240" y="175" font-size="30" font-weight="700" fill="#14213d">106.6</text><text x="240" y="585" font-size="25" fill="#334155">9월</text>
+<rect x="400" y="237" width="120" height="303" rx="14" fill="#5b8db8"/><text x="460" y="217" font-size="30" font-weight="700" fill="#14213d">105.4</text><text x="460" y="585" font-size="25" fill="#334155">10월</text>
+<rect x="620" y="318" width="120" height="222" rx="14" fill="#38618c"/><text x="680" y="298" font-size="30" font-weight="700" fill="#14213d">103.1</text><text x="680" y="585" font-size="25" fill="#334155">11월</text>
+<rect x="840" y="356" width="120" height="184" rx="14" fill="#e76f51"/><text x="900" y="336" font-size="34" font-weight="800" fill="#c2410c">102.0</text><text x="900" y="585" font-size="25" fill="#334155">12월</text>
+</g>
+<text x="70" y="640" font-family="sans-serif" font-size="21" fill="#64748b">주택가격전망지수는 118에서 106으로 12포인트 하락했습니다.</text>
+</svg>
