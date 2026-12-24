@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <rect width="1200" height="675" fill="#0f2a4a"/>
+  <text x="70" y="105" font-size="46" font-weight="700" fill="#ffffff">특허 등록 300만 호 달성</text>
+  <text x="70" y="158" font-size="26" fill="#bcd3ee">1948년 제1호 이후 78년 만 · 미국·일본·중국에 이어 세계 네 번째</text>
+  <g>
+    <rect x="70" y="210" width="320" height="210" rx="18" fill="#ffffff" opacity="0.08"/>
+    <text x="100" y="285" font-size="58" font-weight="700" fill="#ffd166">300만 호</text>
+    <text x="100" y="340" font-size="24" fill="#dbe7f5">누적 특허 등록</text>
+    <text x="100" y="378" font-size="24" fill="#dbe7f5">2026년 12월 24일 발표</text>
+  </g>
+  <g>
+    <rect x="440" y="210" width="320" height="210" rx="18" fill="#ffffff" opacity="0.08"/>
+    <text x="470" y="285" font-size="58" font-weight="700" fill="#7ee0c3">7년</text>
+    <text x="470" y="340" font-size="24" fill="#dbe7f5">200만 호(2019년, 세계 7번째)</text>
+    <text x="470" y="378" font-size="24" fill="#dbe7f5">에서 300만 호까지</text>
+  </g>
+  <g>
+    <rect x="810" y="210" width="320" height="210" rx="18" fill="#ffffff" opacity="0.08"/>
+    <text x="840" y="285" font-size="58" font-weight="700" fill="#ff9e9e">AI 반도체</text>
+    <text x="840" y="340" font-size="24" fill="#dbe7f5">300만 호의 주인공</text>
+    <text x="840" y="378" font-size="24" fill="#dbe7f5">리벨리온 설계 기술</text>
+  </g>
+  <rect x="70" y="470" width="1060" height="120" rx="18" fill="#ffffff" opacity="0.08"/>
+  <text x="100" y="522" font-size="27" font-weight="700" fill="#ffffff">제4차 국가지식재산 기본계획 확정 (2027∼2031년)</text>
+  <text x="100" y="564" font-size="24" fill="#dbe7f5">AI 발명·창작 권리귀속 기준 마련 · IP 집약산업 통계 2028년부터 매년 공표</text>
+  <text x="70" y="640" font-size="20" fill="#8fa9c7">데일리펄스 제작 · 수치 출처: 지식재산처 2026년 12월 24일 발표</text>
+</svg>
