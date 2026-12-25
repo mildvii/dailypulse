@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="675" viewBox="0 0 1080 675">
+<rect width="1080" height="675" fill="#0f2a43"/>
+<text x="60" y="80" font-family="sans-serif" font-size="42" font-weight="700" fill="#ffffff">2027년 기대와 새해 목표</text>
+<text x="60" y="125" font-family="sans-serif" font-size="24" fill="#cfe3f5">피앰아이 조사 · 2026년 12월 15일부터 17일까지 · 1,000명</text>
+<g font-family="sans-serif" font-size="26" fill="#ffffff">
+<text x="60" y="210">2027년이 기대된다</text><rect x="60" y="230" width="257" height="36" fill="#ffb454"/><text x="335" y="258">25.7%</text>
+<text x="60" y="330">새해 목표 건강</text><rect x="60" y="350" width="237" height="36" fill="#4fc3a1"/><text x="315" y="378">23.7%</text>
+<text x="60" y="450">늘리고 싶은 소득·자산</text><rect x="60" y="470" width="548" height="36" fill="#5aa9e6"/><text x="625" y="498">54.8%</text>
+</g>
+<text x="60" y="610" font-family="sans-serif" font-size="22" fill="#cfe3f5">기대는 낮아졌지만 생활 기반을 다지겠다는 다짐은 분명합니다</text>
+</svg>
