@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="2027년 최저임금 안내">
+  <rect width="1200" height="675" fill="#0f2a43"/>
+  <rect x="56" y="52" width="1088" height="571" rx="28" fill="#ffffff"/>
+  <text x="96" y="132" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#2563eb">2027년 1월 1일부터 적용</text>
+  <text x="96" y="218" font-family="Arial, sans-serif" font-size="72" font-weight="800" fill="#0f2a43">최저임금 시급 10,700원</text>
+  <text x="96" y="282" font-family="Arial, sans-serif" font-size="34" fill="#475569">2026년 10,320원보다 380원 인상 · 3.7%</text>
+  <rect x="96" y="338" width="470" height="170" rx="20" fill="#eff6ff"/>
+  <text x="128" y="398" font-family="Arial, sans-serif" font-size="28" fill="#475569">주 40시간 월 환산액</text>
+  <text x="128" y="466" font-family="Arial, sans-serif" font-size="54" font-weight="800" fill="#0f2a43">2,236,300원</text>
+  <rect x="606" y="338" width="470" height="170" rx="20" fill="#fff7ed"/>
+  <text x="638" y="398" font-family="Arial, sans-serif" font-size="28" fill="#475569">월 기준 시간</text>
+  <text x="638" y="466" font-family="Arial, sans-serif" font-size="54" font-weight="800" fill="#0f2a43">209시간</text>
+  <text x="96" y="574" font-family="Arial, sans-serif" font-size="26" fill="#64748b">유급 주휴 8시간 포함 · 전 사업장 동일 적용</text>
+</svg>
