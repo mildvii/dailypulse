@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#0f2a43"/>
+<text x="70" y="95" font-family="sans-serif" font-size="44" font-weight="700" fill="#ffffff">2026 검색창 결산</text>
+<text x="70" y="140" font-family="sans-serif" font-size="24" fill="#cfe3f5">구글코리아 12월 9일 발표 · 네이버 12월 18일 발표 기준</text>
+<g font-family="sans-serif">
+<rect x="70" y="190" width="500" height="180" rx="24" fill="#ffffff"/>
+<text x="110" y="250" font-size="26" fill="#47617a">구글 종합 1위</text>
+<text x="110" y="315" font-size="56" font-weight="700" fill="#0f2a43">제미나이</text>
+<text x="110" y="350" font-size="22" fill="#47617a">코딩 AI 도구 검색 90배 초과</text>
+<rect x="630" y="190" width="500" height="180" rx="24" fill="#ffe9b8"/>
+<text x="670" y="250" font-size="26" fill="#7a5a12">네이버 푸드 1위</text>
+<text x="670" y="315" font-size="56" font-weight="700" fill="#0f2a43">두쫀쿠</text>
+<text x="670" y="350" font-size="22" fill="#7a5a12">최다·급증 검색어 모두 1위</text>
+<rect x="70" y="410" width="500" height="170" rx="24" fill="#d9f0e3"/>
+<text x="110" y="470" font-size="26" fill="#2c5c40">네이버 경제 급증 1위</text>
+<text x="110" y="535" font-size="52" font-weight="700" fill="#0f2a43">코스피 지수</text>
+<rect x="630" y="410" width="500" height="170" rx="24" fill="#f3d9e8"/>
+<text x="670" y="470" font-size="26" fill="#6e3555">월별 1위 중 영화·드라마</text>
+<text x="670" y="535" font-size="52" font-weight="700" fill="#0f2a43">11개 중 7개</text>
+</g>
+<text x="70" y="640" font-family="sans-serif" font-size="20" fill="#9fb8cc">데일리펄스 제작</text>
+</svg>
