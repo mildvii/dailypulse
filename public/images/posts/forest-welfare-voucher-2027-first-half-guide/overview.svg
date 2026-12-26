@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#eef6ee"/>
+<rect x="60" y="55" width="1080" height="565" rx="36" fill="#ffffff"/>
+<text x="600" y="135" text-anchor="middle" font-family="sans-serif" font-size="52" font-weight="700" fill="#14532d">2027 산림복지서비스이용권</text>
+<text x="600" y="195" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#365314">상반기 신청 핵심 일정</text>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="110" y="260" width="300" height="190" rx="24" fill="#dcfce7"/>
+<text x="260" y="325" font-size="30" fill="#166534">지원 금액</text>
+<text x="260" y="395" font-size="54" font-weight="700" fill="#14532d">1인 10만 원</text>
+<rect x="450" y="260" width="300" height="190" rx="24" fill="#fef3c7"/>
+<text x="600" y="325" font-size="30" fill="#92400e">온라인 마감</text>
+<text x="600" y="395" font-size="54" font-weight="700" fill="#78350f">1월 7일 14시</text>
+<rect x="790" y="260" width="300" height="190" rx="24" fill="#dbeafe"/>
+<text x="940" y="325" font-size="30" fill="#1e40af">상반기 선정</text>
+<text x="940" y="395" font-size="54" font-weight="700" fill="#1e3a8a">61,600명</text>
+</g>
+<text x="600" y="540" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#374151">발표 1월 20일 14시 · 사용 기한 6월 17일까지</text>
+<text x="600" y="590" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#6b7280">한국산림복지진흥원 2026년 12월 공고 기준</text>
+</svg>
