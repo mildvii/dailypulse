@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f2a43"/>
+  <text x="70" y="105" font-family="sans-serif" font-size="46" font-weight="700" fill="#ffffff">국민 AI 역량, 학습비까지?</text>
+  <text x="70" y="158" font-family="sans-serif" font-size="27" fill="#bcd7f2">2026년 12월 26일 학습비용 지급 구상 공개 · 모두의 AI 3종 운영 중</text>
+  <g font-family="sans-serif">
+    <rect x="70" y="215" width="320" height="190" rx="18" fill="#ffffff"/>
+    <text x="100" y="275" font-size="26" fill="#47627e">하루 평균 전체 이용자</text>
+    <text x="100" y="335" font-size="52" font-weight="700" fill="#0f2a43">203만 3,000명</text>
+    <text x="100" y="380" font-size="23" fill="#47627e">출시 후 사흘 기준</text>
+    <rect x="440" y="215" width="320" height="190" rx="18" fill="#ffffff"/>
+    <text x="470" y="275" font-size="26" fill="#47627e">활성 이용자 비율</text>
+    <text x="470" y="335" font-size="52" font-weight="700" fill="#0f2a43">약 31%</text>
+    <text x="470" y="380" font-size="23" fill="#47627e">63만 1,000명</text>
+    <rect x="810" y="215" width="320" height="190" rx="18" fill="#ffffff"/>
+    <text x="840" y="275" font-size="26" fill="#47627e">2027년 모두의 AI 예산</text>
+    <text x="840" y="335" font-size="52" font-weight="700" fill="#0f2a43">2,500억 원</text>
+    <text x="840" y="380" font-size="23" fill="#47627e">GPU 등 인프라 1,700억 원</text>
+  </g>
+  <rect x="70" y="465" width="1060" height="110" rx="18" fill="#1d4e79"/>
+  <text x="100" y="515" font-family="sans-serif" font-size="30" font-weight="700" fill="#ffffff">에이닷올 · 톡톡박사 · 이음큐브</text>
+  <text x="100" y="555" font-family="sans-serif" font-size="25" fill="#d7e8f8">국민체험단은 2026년 12월 30일까지 운영됩니다</text>
+  <text x="70" y="635" font-family="sans-serif" font-size="22" fill="#8fb3d4">데일리펄스 제작 · 정책브리핑과 과학기술정보통신부 발표 기준</text>
+</svg>
