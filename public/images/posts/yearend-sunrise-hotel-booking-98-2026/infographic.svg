@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#0f2a43"/>
+<circle cx="980" cy="180" r="90" fill="#ffb84d"/>
+<rect y="470" width="1200" height="205" fill="#123a5c"/>
+<text x="60" y="90" font-family="sans-serif" font-size="44" font-weight="700" fill="#ffffff">연말 숙소 예약률 98% 안팎</text>
+<text x="60" y="140" font-family="sans-serif" font-size="26" fill="#cfe3f5">12월 31일·1월 1일 켄싱턴호텔앤리조트 기준, 2026년 12월 20일 보도</text>
+<g font-family="sans-serif" font-size="28" fill="#ffffff">
+<text x="60" y="230">설악·광안리</text><rect x="300" y="200" width="588" height="38" fill="#ff8a3d"/><text x="905" y="230" font-weight="700">98% 안팎</text>
+<text x="60" y="310">평창·경주·제주</text><rect x="300" y="280" width="540" height="38" fill="#4da3ff"/><text x="857" y="310" font-weight="700">90% 이상</text>
+<text x="60" y="390">전 지점 평균</text><rect x="300" y="360" width="300" height="38" fill="#37c978"/><text x="617" y="390" font-weight="700">전년 대비 +20%p</text>
+</g>
+<g font-family="sans-serif" font-size="30" fill="#ffffff">
+<text x="60" y="545">2027년 1월 1일 일출</text>
+<text x="60" y="600" font-size="26" fill="#cfe3f5">독도 07:26 · 간절곶 07:31 · 해운대 07:32 · 동해 추암 07:38 · 서울 07:47</text>
+</g>
+<text x="60" y="650" font-family="sans-serif" font-size="20" fill="#9db9d2">데일리펄스 제작</text>
+</svg>
