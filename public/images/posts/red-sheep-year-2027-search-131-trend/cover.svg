@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#fff5f0"/>
+  <circle cx="950" cy="150" r="190" fill="#f6c9b8"/>
+  <circle cx="120" cy="560" r="150" fill="#fbe3d8"/>
+  <text x="80" y="120" font-family="sans-serif" font-size="34" fill="#8a3b2e" font-weight="700">2027 정미년 · 붉은 양의 해</text>
+  <text x="80" y="220" font-family="sans-serif" font-size="72" fill="#3d2420" font-weight="800">양띠 검색 131배</text>
+  <text x="80" y="300" font-family="sans-serif" font-size="40" fill="#6b4a44">양 관련 검색 10배 · 양 쿠션 51배</text>
+  <g font-family="sans-serif" font-size="26" fill="#3d2420">
+    <rect x="80" y="380" width="300" height="18" rx="9" fill="#d9534f"/>
+    <text x="80" y="440">양띠 131배</text>
+    <rect x="80" y="470" width="150" height="18" rx="9" fill="#e88a6d"/>
+    <text x="80" y="530">양 쿠션 51배</text>
+    <rect x="80" y="560" width="70" height="18" rx="9" fill="#f2b39a"/>
+    <text x="80" y="620">양 그림 12배</text>
+  </g>
+  <g transform="translate(820,300)">
+    <ellipse cx="0" cy="40" rx="130" ry="95" fill="#ffffff" stroke="#e5c9bd" stroke-width="6"/>
+    <circle cx="-70" cy="-20" r="52" fill="#ffffff" stroke="#e5c9bd" stroke-width="6"/>
+    <circle cx="0" cy="-45" r="58" fill="#ffffff" stroke="#e5c9bd" stroke-width="6"/>
+    <circle cx="70" cy="-20" r="52" fill="#ffffff" stroke="#e5c9bd" stroke-width="6"/>
+    <ellipse cx="95" cy="35" rx="42" ry="52" fill="#f3d9c8"/>
+    <circle cx="82" cy="22" r="6" fill="#3d2420"/>
+    <circle cx="108" cy="22" r="6" fill="#3d2420"/>
+    <path d="M82 52 Q95 64 108 52" stroke="#3d2420" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M58 -8 Q30 -38 62 -52" stroke="#c96a4a" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M132 -8 Q160 -38 128 -52" stroke="#c96a4a" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <rect x="-70" y="120" width="18" height="55" rx="9" fill="#d9b8a6"/>
+    <rect x="52" y="120" width="18" height="55" rx="9" fill="#d9b8a6"/>
+  </g>
+  <text x="80" y="650" font-family="sans-serif" font-size="22" fill="#8a6a62">오늘의집 검색 데이터 · 2026년 11월 26일부터 12월 23일까지</text>
+</svg>
