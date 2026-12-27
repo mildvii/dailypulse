@@ -25,12 +25,22 @@ if (!slug) {
   process.exit(1);
 }
 
+const now = new Date();
 const today = new Intl.DateTimeFormat("en-CA", {
   timeZone: "Asia/Seoul",
   year: "numeric",
   month: "2-digit",
   day: "2-digit",
-}).format(new Date());
+}).format(now);
+// 같은 날짜 글끼리 발행 순서대로 정렬할 수 있도록 발행 시각(KST)도 기록한다.
+const time = new Intl.DateTimeFormat("en-GB", {
+  timeZone: "Asia/Seoul",
+  hour: "2-digit",
+  minute: "2-digit",
+  second: "2-digit",
+  hour12: false,
+}).format(now);
+const publishedAt = `${today}T${time}+09:00`;
 
 const file = path.join(process.cwd(), "content", "posts", `${slug}.md`);
 if (fs.existsSync(file)) {
@@ -42,6 +52,7 @@ const body = `---
 title: "${title}"
 description: "${description}"
 date: "${today}"
+publishedAt: "${publishedAt}"
 category: "${category}"
 tags: []
 author: "데일리펄스 편집부"
