@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f2a43"/>
+  <rect x="70" y="70" width="1060" height="490" rx="28" fill="#ffffff"/>
+  <text x="120" y="165" font-family="sans-serif" font-size="54" font-weight="700" fill="#0f2a43">2027년 통화신용정책 운영방향</text>
+  <text x="120" y="235" font-family="sans-serif" font-size="34" fill="#33536e">기준금리 연 3.25% · 성장 전망 4.1% · 물가 전망 2.4%</text>
+  <g font-family="sans-serif" font-size="30" fill="#16324a">
+    <rect x="120" y="300" width="290" height="110" rx="18" fill="#e8f0f7"/>
+    <text x="150" y="350">점도표 성과 점검</text>
+    <text x="150" y="390" font-size="24" fill="#4a6a84">소통 방식 개선</text>
+    <rect x="455" y="300" width="290" height="110" rx="18" fill="#e8f0f7"/>
+    <text x="485" y="350">경제전망 8월 공표</text>
+    <text x="485" y="390" font-size="24" fill="#4a6a84">11월에서 앞당김</text>
+    <rect x="790" y="300" width="290" height="110" rx="18" fill="#e8f0f7"/>
+    <text x="820" y="350">지원대출 30조 원</text>
+    <text x="820" y="390" font-size="24" fill="#4a6a84">지방 중소기업 확대</text>
+  </g>
+  <text x="120" y="500" font-family="sans-serif" font-size="24" fill="#6b8296">데일리펄스 제작 · 2026년 12월 27일 기준</text>
+</svg>
