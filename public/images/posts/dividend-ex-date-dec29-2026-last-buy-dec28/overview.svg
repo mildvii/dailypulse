@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="2026년 연말 배당 일정 인포그래픽">
+  <rect width="1200" height="675" fill="#0f2a43"/>
+  <text x="70" y="95" font-family="sans-serif" font-size="46" font-weight="700" fill="#ffffff">2026년 연말 배당, 날짜가 먼저입니다</text>
+  <text x="70" y="145" font-family="sans-serif" font-size="27" fill="#cfe3f5">12월 말 결산배당기준일 상장법인 기준 · 한국거래소 안내</text>
+  <line x1="90" y1="360" x2="1110" y2="360" stroke="#7fb3d5" stroke-width="6" stroke-linecap="round"/>
+  <g font-family="sans-serif" text-anchor="middle">
+    <circle cx="170" cy="360" r="58" fill="#f4b942"/>
+    <text x="170" y="350" font-size="30" font-weight="700" fill="#0f2a43">12.28</text>
+    <text x="170" y="385" font-size="22" fill="#0f2a43">월요일</text>
+    <text x="170" y="465" font-size="27" font-weight="700" fill="#ffffff">마지막 매수일</text>
+    <text x="170" y="505" font-size="22" fill="#cfe3f5">12월 30일 결제 완료</text>
+
+    <circle cx="430" cy="360" r="58" fill="#e76f51"/>
+    <text x="430" y="350" font-size="30" font-weight="700" fill="#ffffff">12.29</text>
+    <text x="430" y="385" font-size="22" fill="#ffffff">화요일</text>
+    <text x="430" y="465" font-size="27" font-weight="700" fill="#ffffff">배당락일</text>
+    <text x="430" y="505" font-size="22" fill="#cfe3f5">이날 매수는 이번 배당 제외</text>
+
+    <circle cx="690" cy="360" r="58" fill="#2a9d8f"/>
+    <text x="690" y="350" font-size="30" font-weight="700" fill="#ffffff">12.30</text>
+    <text x="690" y="385" font-size="22" fill="#ffffff">수요일</text>
+    <text x="690" y="465" font-size="27" font-weight="700" fill="#ffffff">연말 폐장일</text>
+    <text x="690" y="505" font-size="22" fill="#cfe3f5">2026년 최종 매매거래일</text>
+
+    <circle cx="950" cy="360" r="58" fill="#ffffff"/>
+    <text x="950" y="350" font-size="30" font-weight="700" fill="#0f2a43">12.31</text>
+    <text x="950" y="385" font-size="22" fill="#0f2a43">목요일</text>
+    <text x="950" y="465" font-size="27" font-weight="700" fill="#ffffff">연말 휴장일</text>
+    <text x="950" y="505" font-size="22" fill="#cfe3f5">결제일에서도 제외</text>
+  </g>
+  <rect x="70" y="565" width="1060" height="62" rx="14" fill="#ffffff" opacity="0.12"/>
+  <text x="600" y="606" font-family="sans-serif" font-size="25" text-anchor="middle" fill="#ffffff">기준일을 이듬해로 옮긴 회사는 이 달력이 적용되지 않습니다. 공시 확인이 먼저입니다.</text>
+</svg>
