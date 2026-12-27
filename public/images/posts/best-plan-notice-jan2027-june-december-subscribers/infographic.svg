@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#0f2a4a"/>
+<text x="70" y="110" font-family="sans-serif" font-size="54" font-weight="700" fill="#ffffff">2027년 1월 최적요금제 안내</text>
+<text x="70" y="175" font-family="sans-serif" font-size="34" fill="#bcd6f5">6월 · 12월 가입자 차례</text>
+<rect x="70" y="230" width="320" height="300" rx="24" fill="#ffffff"/>
+<rect x="440" y="230" width="320" height="300" rx="24" fill="#ffffff"/>
+<rect x="810" y="230" width="320" height="300" rx="24" fill="#ffffff"/>
+<text x="100" y="310" font-family="sans-serif" font-size="32" font-weight="700" fill="#0f2a4a">최근 6개월</text>
+<text x="100" y="365" font-family="sans-serif" font-size="28" fill="#334155">음성 · 문자 · 데이터</text>
+<text x="100" y="410" font-family="sans-serif" font-size="28" fill="#334155">평균 이용량 분석</text>
+<text x="470" y="310" font-family="sans-serif" font-size="32" font-weight="700" fill="#0f2a4a">함께 확인</text>
+<text x="470" y="365" font-family="sans-serif" font-size="28" fill="#334155">위약금 · 혜택 변동</text>
+<text x="470" y="410" font-family="sans-serif" font-size="28" fill="#334155">변경 절차 안내</text>
+<text x="840" y="310" font-family="sans-serif" font-size="32" font-weight="700" fill="#0f2a4a">안내 채널</text>
+<text x="840" y="365" font-family="sans-serif" font-size="28" fill="#334155">문자 · 앱 · 청구서</text>
+<text x="840" y="410" font-family="sans-serif" font-size="28" fill="#334155">자동 변경 아님</text>
+<text x="70" y="610" font-family="sans-serif" font-size="24" fill="#bcd6f5">기준: 2026년 12월 1일 과학기술정보통신부 발표 · 데일리펄스 제작</text>
+</svg>
