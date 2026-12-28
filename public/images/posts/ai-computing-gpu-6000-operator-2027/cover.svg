@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f1e3d"/>
+  <text x="80" y="110" font-family="sans-serif" font-size="44" font-weight="bold" fill="#ffffff">2027년 AI 컴퓨팅자원 사업</text>
+  <text x="80" y="170" font-family="sans-serif" font-size="30" fill="#bcd2ff">GPU 약 6,000장 임차 · 총사업비 3,870억 원 (VAT 포함)</text>
+  <rect x="80" y="260" width="1040" height="90" rx="12" fill="#1d3461"/>
+  <rect x="80" y="260" width="1033" height="90" rx="12" fill="#4f8cff"/>
+  <text x="110" y="318" font-family="sans-serif" font-size="30" font-weight="bold" fill="#ffffff">공급사 몫 3,845억 원 내외 (약 99.4%)</text>
+  <rect x="80" y="400" width="1040" height="90" rx="12" fill="#1d3461"/>
+  <rect x="80" y="400" width="14" height="90" rx="7" fill="#ffb454"/>
+  <text x="120" y="458" font-family="sans-serif" font-size="30" font-weight="bold" fill="#ffffff">운영기관 몫 25억 원 이내 (약 0.6%)</text>
+  <text x="80" y="575" font-family="sans-serif" font-size="26" fill="#bcd2ff">운영기관 접수 2027년 1월 14일부터 1월 25일 15시까지</text>
+  <text x="80" y="620" font-family="sans-serif" font-size="22" fill="#7f97c4">과학기술정보통신부 공고 제2026-1195호 기준 · 데일리펄스 제작</text>
+</svg>
