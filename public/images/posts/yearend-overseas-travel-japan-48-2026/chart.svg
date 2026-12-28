@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#0f2a43"/>
+<text x="70" y="90" font-family="sans-serif" font-size="44" font-weight="700" fill="#ffffff">연말연시 국제선 예약, 절반은 일본</text>
+<text x="70" y="140" font-family="sans-serif" font-size="26" fill="#bcd3e8">2026년 12월 21일부터 2027년 1월 3일까지 예약 인원 비중</text>
+<g font-family="sans-serif" font-size="30" fill="#ffffff">
+<text x="70" y="235">일본 전체</text><rect x="300" y="205" width="726" height="44" rx="8" fill="#ffb454"/><text x="1045" y="238" font-weight="700">48.4%</text>
+<text x="70" y="325">후쿠오카</text><rect x="300" y="295" width="171" height="44" rx="8" fill="#5ec8d8"/><text x="490" y="328">11.4%</text>
+<text x="70" y="415">오사카 간사이</text><rect x="300" y="385" width="168" height="44" rx="8" fill="#5ec8d8"/><text x="487" y="418">11.2%</text>
+<text x="70" y="505">도쿄 나리타</text><rect x="300" y="475" width="116" height="44" rx="8" fill="#5ec8d8"/><text x="435" y="508">7.7%</text>
+<text x="70" y="595">중국 전체</text><rect x="300" y="565" width="72" height="44" rx="8" fill="#ff7a7a"/><text x="392" y="598">4.8%</text>
+</g>
+<text x="70" y="655" font-family="sans-serif" font-size="20" fill="#8fb0cc">자료: 놀유니버스 집계, 2026년 12월 27일 발표 · 데일리펄스 제작</text>
+</svg>
