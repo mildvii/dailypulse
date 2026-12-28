@@ -111,7 +111,7 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
             {cat.name}
           </Link>
           <span aria-hidden="true">/</span>
-          <span className="text-ink-soft">기사</span>
+          <span aria-current="page" className="text-ink-soft">{post.title}</span>
         </nav>
 
         <div className="mt-5 max-w-3xl">

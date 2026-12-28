@@ -3,6 +3,7 @@ import path from "node:path";
 import matter from "gray-matter";
 import { Marked, type Tokens } from "marked";
 import { categoryBySlug, type CategorySlug } from "@/config/site";
+import { publishedOrder } from "./published-order";
 
 export type PostMeta = {
   slug: string;
@@ -10,6 +11,12 @@ export type PostMeta = {
   description: string;
   /** ISO 날짜 (YYYY-MM-DD) */
   date: string;
+  /**
+   * 발행 시각 (ISO 8601). 같은 날짜 글끼리의 정렬 기준.
+   * frontmatter publishedAt(또는 시각 포함 date) → 기존 글은 최초 커밋 시각
+   * (published-order.ts) → 없으면 해당 날짜 00:00 KST 순으로 정한다.
+   */
+  publishedAt: string;
   updated?: string;
   category: CategorySlug;
   tags: string[];
@@ -42,6 +49,39 @@ function readingMinutes(chars: number): number {
   return Math.max(1, Math.round(chars / 500));
 }
 
+/**
+ * frontmatter 날짜 값을 정규화한다.
+ * 따옴표 없는 `date: 2026-12-27`은 YAML 파서가 Date 객체로 읽어
+ * String() 변환 시 "Sun Dec 27 2026 ..."이 되므로(정렬·표시가 깨짐)
+ * Date 객체와 시각 포함 문자열을 모두 YYYY-MM-DD + 타임스탬프로 바꾼다.
+ */
+function parseDateValue(value: unknown, slug: string, field: string): { date: string; timestamp: number } {
+  if (value instanceof Date) {
+    if (Number.isNaN(value.getTime())) {
+      throw new Error(`[posts] ${slug}: ${field} 날짜를 해석할 수 없습니다.`);
+    }
+    // YAML 날짜만 있는 값은 UTC 자정으로 파싱되므로 ISO 앞부분이 곧 날짜다.
+    return { date: value.toISOString().slice(0, 10), timestamp: value.getTime() };
+  }
+  const raw = String(value).trim();
+  const match = /^(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}:\d{2}(?::\d{2})?)(Z|[+-]\d{2}:?\d{2})?)?$/.exec(raw);
+  if (!match) {
+    throw new Error(`[posts] ${slug}: ${field}는 YYYY-MM-DD 또는 ISO 8601 시각이어야 합니다. ("${raw}")`);
+  }
+  const [, date, time, offset] = match;
+  // 시각이 있으면 오프셋 없는 값은 KST로 본다. 날짜만 있으면 그날 00:00 KST.
+  const timestamp = Date.parse(time ? `${date}T${time}${offset ?? "+09:00"}` : `${date}T00:00:00+09:00`);
+  if (Number.isNaN(timestamp)) {
+    throw new Error(`[posts] ${slug}: ${field} 날짜를 해석할 수 없습니다. ("${raw}")`);
+  }
+  return { date, timestamp };
+}
+
+function hasTime(value: unknown): boolean {
+  // Date 객체는 따옴표 없는 날짜가 파싱된 것이라 실제 발행 시각이 아니다.
+  return typeof value === "string" && /[T ]\d{2}:\d{2}/.test(value);
+}
+
 function normalizeFrontmatter(data: Record<string, unknown>, slug: string): PostMeta {
   const category = String(data.category ?? "") as CategorySlug;
   if (!categoryBySlug[category]) {
@@ -50,12 +90,24 @@ function normalizeFrontmatter(data: Record<string, unknown>, slug: string): Post
   if (!data.title || !data.description || !data.date) {
     throw new Error(`[posts] ${slug}: title/description/date는 필수입니다.`);
   }
+  const parsedDate = parseDateValue(data.date, slug, "date");
+  // 발행 시각 우선순위: publishedAt > 시각 포함 date > 최초 커밋 시각 > 날짜 자정.
+  // 커밋 시각은 같은 날짜 안에서의 순서에만 쓰므로, 날짜를 소급한 글도
+  // 다른 날짜 글보다 앞으로 튀지 않는다(정렬 1순위는 date).
+  const publishedTimestamp = data.publishedAt
+    ? parseDateValue(data.publishedAt, slug, "publishedAt").timestamp
+    : hasTime(data.date)
+      ? parsedDate.timestamp
+      : publishedOrder[slug]
+        ? Date.parse(publishedOrder[slug])
+        : parsedDate.timestamp;
   return {
     slug,
     title: String(data.title),
     description: String(data.description),
-    date: String(data.date),
-    updated: data.updated ? String(data.updated) : undefined,
+    date: parsedDate.date,
+    publishedAt: new Date(publishedTimestamp).toISOString(),
+    updated: data.updated ? parseDateValue(data.updated, slug, "updated").date : undefined,
     category,
     tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
     author: String(data.author ?? "데일리펄스 편집부"),
@@ -171,7 +223,14 @@ function readAll(): Map<string, Post> {
     return { meta, content };
   });
 
-  posts.sort((a, b) => (a.meta.date < b.meta.date ? 1 : a.meta.date > b.meta.date ? -1 : 0));
+  // 날짜 내림차순, 같은 날짜면 실제 발행 시각 내림차순(슬러그 알파벳순 아님).
+  // 동률이면 슬러그순으로 결정적으로 고정한다.
+  posts.sort(
+    (a, b) =>
+      b.meta.date.localeCompare(a.meta.date) ||
+      b.meta.publishedAt.localeCompare(a.meta.publishedAt) ||
+      a.meta.slug.localeCompare(b.meta.slug),
+  );
 
   const map = new Map<string, Post>();
   posts.forEach((entry, i) => {
@@ -240,8 +299,8 @@ export function getAllTags(): { tag: string; count: number }[] {
 }
 
 function stripBody(post: Post): PostMeta {
-  const { slug, title, description, date, updated, category, tags, author, featured, readingMinutes, charCount, } = post;
-  return { slug, title, description, date, updated, category, tags, author, featured, readingMinutes, charCount };
+  const { slug, title, description, date, publishedAt, updated, category, tags, author, featured, readingMinutes, charCount } = post;
+  return { slug, title, description, date, publishedAt, updated, category, tags, author, featured, readingMinutes, charCount };
 }
 
 /* ------------------------------------------------------------------ */

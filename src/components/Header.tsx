@@ -54,7 +54,7 @@ export function Header() {
       <div className="hidden border-b border-line/70 bg-paper-dim/40 md:block">
         <div className="shell flex h-9 items-center justify-between text-[11.5px] text-ink-mute">
           <p className="tracking-tight">
-            {dateLabel || "2026년 12월 4일 금요일"} · <span className="text-ink/60">오늘의 흐름을 5분에</span>
+            {dateLabel ? `${dateLabel} · ` : ""}<span className="text-ink/60">오늘의 흐름을 5분에</span>
           </p>
           <div className="flex items-center gap-4">
             <Link href="/about" className="hover:text-accent">
