@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#123524"/>
+<text x="60" y="80" font-family="sans-serif" font-size="42" font-weight="700" fill="#ffffff">모두의 AI 2027년 예산 2,500억 원</text>
+<text x="60" y="125" font-family="sans-serif" font-size="24" fill="#cfe8d8">GPU 임차 1,700억 원은 이용 실적에 따라 차등 배분됩니다</text>
+<g font-family="sans-serif" font-size="26" fill="#ffffff">
+<text x="60" y="220">GPU 임차</text><rect x="300" y="190" width="680" height="44" fill="#2e9e6b"/><text x="1000" y="222">1,700억</text>
+<text x="60" y="320">특화 서비스</text><rect x="300" y="290" width="200" height="44" fill="#f2b134"/><text x="520" y="322">500억</text>
+<text x="60" y="420">운영비</text><rect x="300" y="390" width="120" height="44" fill="#4a90d9"/><text x="440" y="422">300억</text>
+</g>
+<text x="60" y="540" font-family="sans-serif" font-size="24" fill="#cfe8d8">출시 3일간 일평균 이용자 203.3만 명 · 활성 이용자 63.1만 명</text>
+<text x="60" y="600" font-family="sans-serif" font-size="20" fill="#9fc4ae">기준: 과학기술정보통신부 2026년 12월 18일·28일 발표 · 데일리펄스 제작</text>
+</svg>
