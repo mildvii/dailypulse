@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#fff7ed"/>
+<circle cx="600" cy="470" r="150" fill="#f97316"/>
+<rect y="470" width="1200" height="205" fill="#1e3a5f"/>
+<text x="600" y="90" text-anchor="middle" font-family="sans-serif" font-size="44" font-weight="bold" fill="#1f2937">2027년 새해 첫 해 일출 시각</text>
+<text x="600" y="140" text-anchor="middle" font-family="sans-serif" font-size="26" fill="#475569">한국천문연구원 2026년 12월 28일 발표 · 해발 0m 기준</text>
+<g font-family="sans-serif" font-size="30" fill="#ffffff" text-anchor="middle">
+<text x="200" y="545">독도</text><text x="200" y="595" font-weight="bold">07:26</text>
+<text x="450" y="545">울산 간절곶</text><text x="450" y="595" font-weight="bold">07:31</text>
+<text x="700" y="545">강릉 정동진</text><text x="700" y="595" font-weight="bold">07:39</text>
+<text x="950" y="545">서울</text><text x="950" y="595" font-weight="bold">07:47</text>
+</g>
+<text x="600" y="650" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#cbd5e1">데일리펄스 제작</text>
+</svg>
