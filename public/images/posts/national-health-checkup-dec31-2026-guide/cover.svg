@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f2a43"/>
+  <rect x="70" y="70" width="1060" height="535" rx="28" fill="#ffffff"/>
+  <rect x="70" y="70" width="1060" height="110" rx="28" fill="#e63946"/>
+  <text x="600" y="142" font-family="sans-serif" font-size="52" font-weight="bold" fill="#ffffff" text-anchor="middle">국가건강검진 12월 31일 마감</text>
+  <text x="600" y="262" font-family="sans-serif" font-size="40" font-weight="bold" fill="#0f2a43" text-anchor="middle">2026년 대상: 짝수년도 출생자</text>
+  <text x="600" y="322" font-family="sans-serif" font-size="32" fill="#3a4a5a" text-anchor="middle">비사무직 직장가입자는 매년 대상 · 기간 연장 없음</text>
+  <g font-family="sans-serif" font-size="30" fill="#0f2a43">
+    <rect x="180" y="372" width="840" height="64" rx="14" fill="#eef4fa"/>
+    <text x="220" y="414">1. 공단 누리집에서 검진대상 조회</text>
+    <rect x="180" y="452" width="840" height="64" rx="14" fill="#eef4fa"/>
+    <text x="220" y="494">2. 검진기관 전화 예약 (1577-1000 문의)</text>
+    <rect x="180" y="532" width="840" height="64" rx="14" fill="#fdf0f1"/>
+    <text x="220" y="574">3. 전날 밤 9시 이후 금식, 신분증 지참</text>
+  </g>
+</svg>
