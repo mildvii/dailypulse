@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f172a"/>
+  <circle cx="1020" cy="90" r="210" fill="#1e3a5f"/>
+  <circle cx="90" cy="620" r="160" fill="#172554"/>
+  <text x="80" y="115" font-family="sans-serif" font-size="34" font-weight="700" fill="#38bdf8">2027년 정부 GPU 배분계획</text>
+  <text x="80" y="210" font-family="sans-serif" font-size="80" font-weight="800" fill="#ffffff">GPU 3만 3000장</text>
+  <text x="80" y="280" font-family="sans-serif" font-size="36" fill="#cbd5e1">산·학·연 지원 과제 공모, 12월 31일 시작</text>
+  <text x="80" y="332" font-family="sans-serif" font-size="30" fill="#94a3b8">B200 기준 환산 · 2026년 12월 30일 의결</text>
+  <g font-family="sans-serif">
+    <rect x="80" y="405" width="240" height="155" rx="24" fill="#ffffff"/>
+    <text x="105" y="472" font-size="50" font-weight="800" fill="#0369a1">8000장</text>
+    <text x="105" y="522" font-size="24" fill="#475569">프론티어AI 개발</text>
+    <rect x="345" y="405" width="240" height="155" rx="24" fill="#ffffff"/>
+    <text x="370" y="472" font-size="50" font-weight="800" fill="#0369a1">5000장</text>
+    <text x="370" y="522" font-size="24" fill="#475569">독자 AI 모델 개발</text>
+    <rect x="610" y="405" width="240" height="155" rx="24" fill="#ffffff"/>
+    <text x="635" y="472" font-size="50" font-weight="800" fill="#0369a1">1만 장</text>
+    <text x="635" y="522" font-size="24" fill="#475569">정부 AI사업</text>
+    <rect x="875" y="405" width="245" height="155" rx="24" fill="#ffffff"/>
+    <text x="900" y="472" font-size="50" font-weight="800" fill="#0369a1">1만 장</text>
+    <text x="900" y="522" font-size="24" fill="#475569">산업계·학계·연구계</text>
+  </g>
+</svg>
