@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f1e3d"/>
+  <text x="70" y="105" font-family="sans-serif" font-size="46" font-weight="bold" fill="#ffffff">K-문샷 AI 과학자 로드맵</text>
+  <text x="70" y="155" font-family="sans-serif" font-size="26" fill="#b9c8e8">2026년 12월 30일 과학기술정보통신부 발표 기준</text>
+  <line x1="110" y1="380" x2="1090" y2="380" stroke="#4d7dd1" stroke-width="6"/>
+  <circle cx="200" cy="380" r="52" fill="#2e6be6"/>
+  <circle cx="500" cy="380" r="52" fill="#2e6be6"/>
+  <circle cx="800" cy="380" r="52" fill="#2e6be6"/>
+  <circle cx="1040" cy="380" r="52" fill="#f2a541"/>
+  <text x="200" y="395" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#ffffff">2027</text>
+  <text x="500" y="395" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#ffffff">2029</text>
+  <text x="800" y="395" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#ffffff">2032</text>
+  <text x="1040" y="395" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#ffffff">2035</text>
+  <text x="200" y="500" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#ffffff">실증 착수</text>
+  <text x="200" y="538" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#b9c8e8">과학 AI-Lab</text>
+  <text x="500" y="500" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#ffffff">협업형</text>
+  <text x="500" y="538" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#b9c8e8">연구자와 함께</text>
+  <text x="800" y="500" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#ffffff">인간 감독형</text>
+  <text x="800" y="538" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#b9c8e8">자율실험실 연계</text>
+  <text x="1040" y="500" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#ffffff">자율연구형</text>
+  <text x="1040" y="538" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#b9c8e8">인간 책임 아래</text>
+  <text x="70" y="625" font-family="sans-serif" font-size="22" fill="#8fa5cc">데일리펄스 제작</text>
+</svg>
