@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">중고거래 결제 전 확인 순서</title>
+<desc id="desc">신원, 물건, 결제 세 단계를 확인하고 외부 링크 결제를 피하라는 그래픽</desc>
+<rect width="1200" height="630" fill="#f4f7fb"/>
+<rect x="64" y="56" width="1072" height="518" rx="36" fill="#ffffff"/>
+<text x="96" y="132" font-family="sans-serif" font-size="52" font-weight="700" fill="#17233b">중고거래, 결제 전 3단계 확인</text>
+<text x="96" y="184" font-family="sans-serif" font-size="28" fill="#52617a">신원 · 물건 · 결제 순서만 지켜도 위험이 크게 줄어듭니다</text>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="96" y="250" width="300" height="190" rx="28" fill="#e8f0fe"/>
+<circle cx="246" cy="312" r="38" fill="#2563eb"/>
+<text x="246" y="326" font-size="38" font-weight="700" fill="#ffffff">1</text>
+<text x="246" y="386" font-size="34" font-weight="700" fill="#17233b">신원 확인</text>
+<text x="246" y="424" font-size="23" fill="#52617a">계좌 명의와 신고 이력</text>
+<rect x="450" y="250" width="300" height="190" rx="28" fill="#e9f7ef"/>
+<circle cx="600" cy="312" r="38" fill="#16803c"/>
+<text x="600" y="326" font-size="38" font-weight="700" fill="#ffffff">2</text>
+<text x="600" y="386" font-size="34" font-weight="700" fill="#17233b">물건 확인</text>
+<text x="600" y="424" font-size="23" fill="#52617a">실물 사진과 하자 기록</text>
+<rect x="804" y="250" width="300" height="190" rx="28" fill="#fff1e5"/>
+<circle cx="954" cy="312" r="38" fill="#d97706"/>
+<text x="954" y="326" font-size="38" font-weight="700" fill="#ffffff">3</text>
+<text x="954" y="386" font-size="34" font-weight="700" fill="#17233b">결제 확인</text>
+<text x="954" y="424" font-size="23" fill="#52617a">안전결제, 외부 링크 금지</text>
+</g>
+<text x="96" y="522" font-family="sans-serif" font-size="25" font-weight="700" fill="#b42318">선입금 할인과 다른 명의 계좌는 거래 중단 신호입니다</text>
+</svg>

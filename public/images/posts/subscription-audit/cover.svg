@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">구독료 30분 점검</title>
+<desc id="desc">결제 내역 모으기, 사용 여부 나누기, 해지와 알림 설정으로 월 3만 원을 줄이는 그래픽</desc>
+<rect width="1200" height="630" fill="#f6f4fb"/>
+<rect x="64" y="56" width="1072" height="518" rx="36" fill="#ffffff"/>
+<text x="96" y="132" font-family="sans-serif" font-size="52" font-weight="700" fill="#241b3a">구독료 30분 점검</text>
+<text x="96" y="184" font-family="sans-serif" font-size="28" fill="#5b5470">안 쓰는 구독 두 개만 정리해도 연 36만 원이 남습니다</text>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="96" y="250" width="300" height="190" rx="28" fill="#ece8ff"/>
+<text x="246" y="330" font-size="46" font-weight="700" fill="#5b3df5">3개월</text>
+<text x="246" y="386" font-size="30" font-weight="700" fill="#241b3a">명세서 확인</text>
+<text x="246" y="424" font-size="23" fill="#5b5470">반복 결제에 표시</text>
+<rect x="450" y="250" width="300" height="190" rx="28" fill="#e8f0fe"/>
+<text x="600" y="330" font-size="46" font-weight="700" fill="#2563eb">30일</text>
+<text x="600" y="386" font-size="30" font-weight="700" fill="#241b3a">사용 여부 판단</text>
+<text x="600" y="424" font-size="23" fill="#5b5470">유지 · 조정 · 해지</text>
+<rect x="804" y="250" width="300" height="190" rx="28" fill="#e9f7ef"/>
+<text x="954" y="330" font-size="46" font-weight="700" fill="#16803c">월 3만 원</text>
+<text x="954" y="386" font-size="30" font-weight="700" fill="#241b3a">줄인 돈 이동</text>
+<text x="954" y="424" font-size="23" fill="#5b5470">목표 통장으로 자동이체</text>
+</g>
+<text x="96" y="522" font-family="sans-serif" font-size="25" font-weight="700" fill="#7c2d12">무료 체험 종료일과 결제 3일 전 알림을 달력에 넣으세요</text>
+</svg>

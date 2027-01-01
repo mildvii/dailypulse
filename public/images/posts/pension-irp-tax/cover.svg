@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#16294d"/>
+<text x="80" y="120" font-family="sans-serif" font-size="54" font-weight="700" fill="#ffffff">연금저축·IRP 세액공제</text>
+<text x="80" y="190" font-family="sans-serif" font-size="36" fill="#bcd2f5">합산 한도 900만 원, 순서가 중요합니다</text>
+<rect x="80" y="260" width="620" height="120" rx="16" fill="#2f6fed"/>
+<text x="120" y="315" font-family="sans-serif" font-size="34" font-weight="700" fill="#ffffff">연금저축 600만 원</text>
+<text x="120" y="355" font-family="sans-serif" font-size="24" fill="#dbe7ff">먼저 채우는 구간</text>
+<rect x="720" y="260" width="340" height="120" rx="16" fill="#f2c94c"/>
+<text x="760" y="315" font-family="sans-serif" font-size="34" font-weight="700" fill="#16294d">IRP 300만 원</text>
+<text x="760" y="355" font-family="sans-serif" font-size="24" fill="#5a4a12">합산 900만 원</text>
+<g font-family="sans-serif" font-size="30" fill="#ffffff">
+<text x="80" y="470">총급여 5,500만 원 이하: 16.5%</text>
+<text x="80" y="520">총급여 5,500만 원 초과: 13.2%</text>
+</g>
+<text x="760" y="500" font-family="sans-serif" font-size="30" fill="#bcd2f5">최대 148만 5,000원</text>
+<text x="80" y="585" font-family="sans-serif" font-size="24" fill="#bcd2f5">데일리펄스 제작</text>
+</svg>
