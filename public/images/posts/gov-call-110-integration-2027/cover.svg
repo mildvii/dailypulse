@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#0f2a4a"/>
+<circle cx="600" cy="300" r="150" fill="#ffffff"/>
+<text x="600" y="345" text-anchor="middle" font-family="sans-serif" font-size="110" font-weight="bold" fill="#0f2a4a">110</text>
+<text x="600" y="110" text-anchor="middle" font-family="sans-serif" font-size="44" font-weight="bold" fill="#ffffff">정부 민원상담, 하나의 번호로</text>
+<g font-family="sans-serif" font-size="30" fill="#ffffff" text-anchor="middle">
+<rect x="90" y="500" width="280" height="80" rx="16" fill="#1d5fa8"/><text x="230" y="552">대표번호 통합 21개</text>
+<rect x="460" y="500" width="280" height="80" rx="16" fill="#1d5fa8"/><text x="600" y="552">2027년 목표 34개</text>
+<rect x="830" y="500" width="280" height="80" rx="16" fill="#1d5fa8"/><text x="970" y="552">365일 24시간</text>
+</g>
+<text x="600" y="645" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#cfe3f5">긴급 112 · 재난 119 · 민원상담 110</text>
+</svg>
