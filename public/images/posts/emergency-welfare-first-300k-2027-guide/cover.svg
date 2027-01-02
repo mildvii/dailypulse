@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f2a43"/>
+  <rect x="70" y="70" width="1060" height="535" rx="28" fill="#ffffff"/>
+  <text x="130" y="190" font-family="sans-serif" font-size="54" font-weight="700" fill="#0f2a43">긴급복지 우선드림</text>
+  <text x="130" y="270" font-family="sans-serif" font-size="40" fill="#24507a">현장 확인 뒤 30만 원 먼저 지급</text>
+  <rect x="130" y="330" width="940" height="14" rx="7" fill="#e8eef4"/>
+  <rect x="130" y="330" width="300" height="14" rx="7" fill="#e4572e"/>
+  <text x="130" y="420" font-family="sans-serif" font-size="34" fill="#333333">먼저 받은 30만 원은 생계지원금에서 차감</text>
+  <text x="130" y="490" font-family="sans-serif" font-size="34" fill="#333333">상담은 읍·면·동 행정복지센터와 국번 없이 129</text>
+  <text x="130" y="560" font-family="sans-serif" font-size="28" fill="#6b7a89">2027년 1월 시행 · 데일리펄스 제작</text>
+</svg>
