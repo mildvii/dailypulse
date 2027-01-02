@@ -30,12 +30,13 @@ export default function CarTaxPage() {
     <ToolShell
       kicker="TOOLS · 자동차세"
       title="자동차세 연납 할인 계산기"
-      basis="2026년 지방세법 기준 · 2026-12-21 확인 · 비영업용 승용차 전용"
+      basis="2027년 지방세법 기준 · 2027-01-02 확인 · 비영업용 승용차 전용"
       formula={<>
         <p>연세액 = 배기량 × cc당 세액(1,000cc 이하 80원, 1,600cc 이하 140원, 초과 200원). 전기차 등 그 밖의 승용자동차는 연 100,000원 정액입니다.</p>
         <p>차령 경감 = 차령 3년차부터 연 5%씩, 최대 50%(12년 이상). 전기차는 경감이 없습니다.</p>
         <p>연납 공제 = 연세액 × 잔여일수 ÷ 365 × 이자율 연 5%(1월 334일, 3월 275일). 6월 연납은 제2기분의 5%, 9월은 제2기분 × 92/184 × 5%입니다.</p>
         <p>지방교육세 = 공제 후 자동차세의 30%. 지자체 조례로 세율이 달라질 수 있어 실제 고지서와 다를 수 있습니다.</p>
+        <p>2027년 1월 연납 신청·납부 기간은 1월 16일부터 2월 1일까지입니다(1월 31일이 일요일이라 다음 날까지). 공제 이자율은 연 5%로 2026년과 같고, 1월 연납 실효 공제율은 연세액의 약 4.58%입니다.</p>
       </>}
       sources={[
         { label: "국가법령정보센터 지방세법 제127·128·151조", url: "https://www.law.go.kr/법령/지방세법" },
@@ -64,7 +65,7 @@ export default function CarTaxPage() {
         <div>
           <label className={labelCls}>연납 신청 월</label>
           <select className={inputCls} value={month} onChange={(e) => setMonth(Number(e.target.value))}>
-            <option value={1}>1월 (1월 16~31일)</option>
+            <option value={1}>1월 (2027년 1월 16일~2월 1일)</option>
             <option value={3}>3월</option>
             <option value={6}>6월</option>
             <option value={9}>9월</option>
