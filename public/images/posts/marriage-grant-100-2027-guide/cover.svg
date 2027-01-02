@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="2027년 혼인지원금 부부 100만 원 안내">
+  <rect width="1200" height="675" fill="#fff7ed"/>
+  <rect x="64" y="56" width="1072" height="563" rx="36" fill="#ffffff" stroke="#fed7aa" stroke-width="3"/>
+  <text x="110" y="145" font-family="sans-serif" font-size="34" font-weight="700" fill="#c2410c">2027년 혼인지원금</text>
+  <text x="110" y="235" font-family="sans-serif" font-size="82" font-weight="800" fill="#1f2937">부부 100만 원</text>
+  <text x="110" y="300" font-family="sans-serif" font-size="34" fill="#4b5563">1인당 50만 원 · 생애 한 번</text>
+  <rect x="110" y="360" width="450" height="150" rx="24" fill="#ffedd5"/>
+  <text x="145" y="420" font-family="sans-serif" font-size="28" font-weight="700" fill="#9a3412">대상</text>
+  <text x="145" y="472" font-family="sans-serif" font-size="31" fill="#1f2937">2027.1.1 이후 첫 혼인신고</text>
+  <rect x="610" y="360" width="450" height="150" rx="24" fill="#e0f2fe"/>
+  <text x="645" y="420" font-family="sans-serif" font-size="28" font-weight="700" fill="#075985">신청</text>
+  <text x="645" y="472" font-family="sans-serif" font-size="31" fill="#1f2937">2027년 하반기부터 · 1년 이내</text>
+  <text x="110" y="575" font-family="sans-serif" font-size="25" fill="#6b7280">소득과 연령 제한 없음 · 상반기 신고자 포함</text>
+</svg>
